@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>File Form Report - Campus Lost & Found</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar navbar-expand-lg navbar-dark custom-nav shadow-sm">
+    <div class="container">
+        <a class="navbar-brand fw-bold" href="main.html"><i class="bi bi-shield-lock-fill text-warning me-1"></i> Campus Database Portal</a>
+        <div class="ms-auto">
+            <a href="main.html" class="btn btn-outline-light btn-sm fw-bold px-3"><i class="bi bi-arrow-left me-1"></i> Dashboard</a>
+        </div>
+    </div>
+</nav>
+
+<div class="container py-5 flex-grow-1 d-flex align-items-center">
+    <div class="row justify-content-center w-100 m-0">
+        <div class="col-md-6">
+            <div class="card p-4 shadow border-0 form-card">
+                <div class="text-center mb-4">
+                    <i class="bi bi-file-earmark-text text-primary display-5"></i>
+                    <h3 class="fw-bold mt-2 mb-1">Submit Item Record</h3>
+                    <p class="text-muted small">Fill out item characteristics accurately</p>
+                </div>
+
+                <form id="report-form">
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Report Status Classification</label>
+                        <select id="report-status" class="form-select" required>
+                            <option value="Lost">Lost (Looking For Missing Belonging)</option>
+                            <option value="Found">Found (Discovered Abandoned Object)</option>
+                        </select>
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Item Title / Descriptor</label>
+                        <input type="text" id="report-name" class="form-control" required placeholder="e.g., Red Apple iPad Pro, Matte Water Bottle">
+                    </div>
+                    <div class="mb-3">
+                        <label class="form-label fw-semibold">Approximate Campus Location Area</label>
+                        <input type="text" id="report-location" class="form-control" required placeholder="e.g., Engineering West Quad, Room 201">
+                    </div>
+                    <div class="mb-4">
+                        <label class="form-label fw-semibold">Item Image URL Link <span class="text-muted fw-normal">(Optional)</span></label>
+                        <input type="url" id="report-img" class="form-control" placeholder="Provide direct asset photo web-link">
+                    </div>
+                    <button type="submit" class="btn btn-primary w-100 fw-bold py-2.5 custom-btn-shadow">
+                        Upload to Public Feed <i class="bi bi-cloud-arrow-up ms-1"></i>
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
